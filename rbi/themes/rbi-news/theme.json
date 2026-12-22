@@ -1,5 +1,23 @@
 {
   "name": "rbi-news",
-  "version": "0.1.0",
-  "description": "RBI News — lokalni informativni portal"
+  "version": "0.2.0",
+  "description": "RBI News — lokalni informativni portal",
+  "menus": {
+    "header": {
+      "title": "Glavna navigacija",
+      "default": [
+        {
+          "label": "Naslovnica",
+          "url": "/"
+        },
+        {
+          "label": "Vijesti",
+          "archive": "blog"
+        }
+      ]
+    },
+    "footer": {
+      "title": "Podnožje"
+    }
+  }
 }
