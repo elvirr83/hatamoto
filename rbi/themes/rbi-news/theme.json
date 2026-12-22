@@ -1,6 +1,6 @@
 {
   "name": "rbi-news",
-  "version": "0.6.0",
+  "version": "0.8.0",
   "description": "RBI News — lokalni informativni portal",
   "menus": {
     "header": {
@@ -129,5 +129,10 @@
         "default": true
       }
     }
+  },
+  "strings": {
+    "comments_title": "Komentari",
+    "comment_notify_replies": "Obavijesti me o odgovorima",
+    "comment_dead": "[uklonjeno]"
   }
 }
