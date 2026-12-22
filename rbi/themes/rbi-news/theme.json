@@ -1,6 +1,6 @@
 {
   "name": "rbi-news",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "RBI News — lokalni informativni portal",
   "menus": {
     "header": {
@@ -67,6 +67,16 @@
         "type": "string",
         "title": "Unutar članka — naziv oglašivača",
         "default": "Oglas"
+      },
+      "rbi_color_mode": {
+        "type": "string",
+        "title": "Izgled vijesti",
+        "enum": [
+          "auto",
+          "light",
+          "dark"
+        ],
+        "default": "auto"
       }
     }
   }
