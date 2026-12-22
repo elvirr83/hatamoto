@@ -1,0 +1,12 @@
+# Local development only; use with docker-compose.yml.
+services:
+  db:
+    ports: !reset []
+    environment:
+      POSTGRES_PASSWORD: "${RBI_DB_PASSWORD:?Set RBI_DB_PASSWORD to a random hex string}"
+  hatamoto:
+    environment:
+      DATABASE_URL: "postgres://hatamoto:${RBI_DB_PASSWORD:?Set RBI_DB_PASSWORD}@db:5432/hatamoto?sslmode=disable"
+      HATAMOTO_UPDATES: notify
+    ports: !override
+      - "127.0.0.1:8090:8090"
