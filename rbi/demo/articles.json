@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "rbi-demo-lokalno-1",
+    "category": "Lokalno",
+    "title": "[DEMO] Kako unaprijediti javne prostore u lokalnoj zajednici",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Lokalno. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-lokalno-2",
+    "category": "Lokalno",
+    "title": "[DEMO] Pregled teme: Kako unaprijediti javne prostore u lokalnoj zajednici",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Lokalno. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-bih-1",
+    "category": "BiH",
+    "title": "[DEMO] Digitalne usluge kao prilika za građane",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike BiH. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-bih-2",
+    "category": "BiH",
+    "title": "[DEMO] Pregled teme: Digitalne usluge kao prilika za građane",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike BiH. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-ekonomija-1",
+    "category": "Ekonomija",
+    "title": "[DEMO] Mala preduzeća i razvoj lokalne ekonomije",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Ekonomija. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-ekonomija-2",
+    "category": "Ekonomija",
+    "title": "[DEMO] Pregled teme: Mala preduzeća i razvoj lokalne ekonomije",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Ekonomija. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-sport-1",
+    "category": "Sport",
+    "title": "[DEMO] Značaj sportskih aktivnosti za mlade",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Sport. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-sport-2",
+    "category": "Sport",
+    "title": "[DEMO] Pregled teme: Značaj sportskih aktivnosti za mlade",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Sport. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-kultura-1",
+    "category": "Kultura",
+    "title": "[DEMO] Kulturna baština i nove generacije",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Kultura. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-kultura-2",
+    "category": "Kultura",
+    "title": "[DEMO] Pregled teme: Kulturna baština i nove generacije",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Kultura. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-tehnologija-1",
+    "category": "Tehnologija",
+    "title": "[DEMO] Kako zaštititi privatnost na internetu",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Tehnologija. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-tehnologija-2",
+    "category": "Tehnologija",
+    "title": "[DEMO] Pregled teme: Kako zaštititi privatnost na internetu",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Tehnologija. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-lifestyle-1",
+    "category": "Lifestyle",
+    "title": "[DEMO] Ideje za aktivan vikend",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Lifestyle. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-lifestyle-2",
+    "category": "Lifestyle",
+    "title": "[DEMO] Pregled teme: Ideje za aktivan vikend",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Lifestyle. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-politika-1",
+    "category": "Politika",
+    "title": "[DEMO] Kako građani mogu učestvovati u javnim raspravama",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Politika. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-politika-2",
+    "category": "Politika",
+    "title": "[DEMO] Pregled teme: Kako građani mogu učestvovati u javnim raspravama",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Politika. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-turizam-1",
+    "category": "Turizam",
+    "title": "[DEMO] Ideje za promociju domaćih destinacija",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Turizam. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  },
+  {
+    "slug": "rbi-demo-turizam-2",
+    "category": "Turizam",
+    "title": "[DEMO] Pregled teme: Ideje za promociju domaćih destinacija",
+    "excerpt": "Primjer sadržaja za demonstraciju izgleda portala. Nije stvarna vijest.",
+    "content": "<p>Ovo je izmišljeni demonstracijski članak iz rubrike Turizam. Služi isključivo za testiranje prikaza sadržaja.</p><h2>Primjer podnaslova</h2><p>Ovdje urednik može dodati tekst, fotografije i druge informacije. Ovaj sadržaj nije izvještaj o stvarnim događajima.</p>"
+  }
+]
