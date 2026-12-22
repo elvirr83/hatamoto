@@ -1,6 +1,6 @@
 {
   "name": "rbi-news",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "RBI News — lokalni informativni portal",
   "menus": {
     "header": {
@@ -77,6 +77,16 @@
           "dark"
         ],
         "default": "auto"
+      },
+      "rbi_brand": {
+        "type": "string",
+        "title": "Naziv portala",
+        "default": "RBI News"
+      },
+      "rbi_tagline": {
+        "type": "string",
+        "title": "Slogan portala",
+        "default": "Vijesti koje su vam važne"
       }
     }
   }
