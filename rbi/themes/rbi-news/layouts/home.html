@@ -1,8 +1,9 @@
 {{define "content"}}
 <div class="rbi-news">
+{{if and .Settings.ad_top_image .Settings.ad_top_url}}<aside class="rbi-ad rbi-ad-top" aria-label="Oglas"><span>Oglas</span><a href="{{safeurl .Settings.ad_top_url}}" rel="sponsored noopener" target="_blank"><img src="{{safeurl .Settings.ad_top_image}}" alt="{{.Settings.ad_top_alt}}" loading="lazy"></a></aside>{{end}}
 <section aria-labelledby="rbi-top"><h1 id="rbi-top">Najnovije vijesti</h1>
 {{with query (dict "schema" "blog" "limit" 9)}}<div class="rbi-grid">
 {{range .Items}}<article class="rbi-card">{{if .Image}}<a href="{{.URL}}"><img src="{{.Image}}" alt="" loading="lazy"></a>{{end}}<div class="rbi-card-body"><span class="rbi-category">{{.Category}}</span><h2><a href="{{.URL}}">{{.Title}}</a></h2><time>{{formatDate .PublishedAt "02.01.2006. 15:04" "Europe/Sarajevo"}}</time><p>{{.Excerpt}}</p></div></article>{{else}}<p>Trenutno nema objavljenih vijesti.</p>{{end}}</div>{{end}}
 </section>
-<aside class="rbi-popular"><h2>Najčitanije</h2>{{with query (dict "schema" "blog" "order" "popular_7" "limit" 5)}}<ol>{{range .Items}}<li><a href="{{.URL}}">{{.Title}}</a></li>{{end}}</ol>{{end}}</aside>
+<aside class="rbi-popular">{{if and .Settings.ad_sidebar_image .Settings.ad_sidebar_url}}<aside class="rbi-ad rbi-ad-sidebar" aria-label="Oglas"><span>Oglas</span><a href="{{safeurl .Settings.ad_sidebar_url}}" rel="sponsored noopener" target="_blank"><img src="{{safeurl .Settings.ad_sidebar_image}}" alt="{{.Settings.ad_sidebar_alt}}" loading="lazy"></a></aside>{{end}}<h2>Najčitanije</h2>{{with query (dict "schema" "blog" "order" "popular_7" "limit" 5)}}<ol>{{range .Items}}<li><a href="{{.URL}}">{{.Title}}</a></li>{{end}}</ol>{{end}}</aside>
 </div>{{end}}
