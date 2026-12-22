@@ -1,0 +1,3 @@
+# RBI News demo
+
+18 fictional articles across nine editorial topics. All titles and bodies are explicitly marked DEMO. Run `python3 rbi/demo/seed.py` for a dry run, then `python3 rbi/demo/seed.py --apply` only against a fresh test database with the Hatamoto CLI configured. Drafts are created, not published. Assign taxonomy categories and images in admin, then publish selected drafts for visual testing. Do not rerun on an already seeded database; duplicate handling is not implemented. Remove only verified demo entries (slugs beginning `rbi-demo-`) through admin. No automatic deletion is provided. Never point this script at production. The importer has not been integration-tested.
