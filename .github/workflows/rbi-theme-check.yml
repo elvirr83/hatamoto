@@ -1,0 +1,21 @@
+name: RBI News validation
+on:
+  push:
+    branches: [rbi-portal-v1]
+    paths: ['rbi/**', '.github/workflows/rbi-theme-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate demo data
+        run: |
+          python3 -m json.tool rbi/themes/rbi-news/theme.json >/dev/null
+          python3 rbi/demo/seed.py
+          python3 -m py_compile rbi/demo/seed.py
+      - name: Check theme using pinned Hatamoto release
+        run: |
+          docker run --rm --entrypoint hatamoto -v "$PWD/rbi/themes/rbi-news:/theme:ro" ghcr.io/zen-labs-corp/hatamoto:v1.5.2 theme check /theme
