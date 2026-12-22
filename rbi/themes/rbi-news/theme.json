@@ -1,6 +1,6 @@
 {
   "name": "rbi-news",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "RBI News — lokalni informativni portal",
   "menus": {
     "header": {
@@ -18,6 +18,56 @@
     },
     "footer": {
       "title": "Podnožje"
+    }
+  },
+  "settings_schema": {
+    "type": "object",
+    "properties": {
+      "ad_top_image": {
+        "type": "string",
+        "title": "Iznad vijesti — URL slike",
+        "default": ""
+      },
+      "ad_top_url": {
+        "type": "string",
+        "title": "Iznad vijesti — odredišni URL",
+        "default": ""
+      },
+      "ad_top_alt": {
+        "type": "string",
+        "title": "Iznad vijesti — naziv oglašivača",
+        "default": "Oglas"
+      },
+      "ad_sidebar_image": {
+        "type": "string",
+        "title": "Bočna kolona — URL slike",
+        "default": ""
+      },
+      "ad_sidebar_url": {
+        "type": "string",
+        "title": "Bočna kolona — odredišni URL",
+        "default": ""
+      },
+      "ad_sidebar_alt": {
+        "type": "string",
+        "title": "Bočna kolona — naziv oglašivača",
+        "default": "Oglas"
+      },
+      "ad_article_image": {
+        "type": "string",
+        "title": "Unutar članka — URL slike",
+        "default": ""
+      },
+      "ad_article_url": {
+        "type": "string",
+        "title": "Unutar članka — odredišni URL",
+        "default": ""
+      },
+      "ad_article_alt": {
+        "type": "string",
+        "title": "Unutar članka — naziv oglašivača",
+        "default": "Oglas"
+      }
     }
   }
 }
