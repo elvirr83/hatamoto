@@ -1,5 +1,5 @@
 {{define "content"}}
-<div class="rbi-news">
+<div class="rbi-news" data-rbi-mode="{{.Settings.rbi_color_mode}}">
 {{if and .Settings.ad_top_image .Settings.ad_top_url}}<aside class="rbi-ad rbi-ad-top" aria-label="Oglas"><span>Oglas</span><a href="{{safeurl .Settings.ad_top_url}}" rel="sponsored noopener" target="_blank"><img src="{{safeurl .Settings.ad_top_image}}" alt="{{.Settings.ad_top_alt}}" loading="lazy"></a></aside>{{end}}
 <section aria-labelledby="rbi-top"><h1 id="rbi-top">Najnovije vijesti</h1>
 {{with query (dict "schema" "blog" "limit" 9)}}<div class="rbi-grid">
